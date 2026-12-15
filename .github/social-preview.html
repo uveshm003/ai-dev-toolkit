@@ -1,69 +1,136 @@
 <!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: 1280px; height: 640px; overflow: hidden; }
-  body {
-    background: #0b0f17;
-    color: #e6edf3;
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
-    position: relative;
-  }
-  .grid {
-    position: absolute; inset: 0;
-    background-image:
-      linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
-    background-size: 40px 40px;
-    mask-image: radial-gradient(ellipse at 30% 40%, #000 30%, transparent 80%);
-  }
-  .glow {
-    position: absolute; width: 760px; height: 760px; right: -220px; top: -260px;
-    background: radial-gradient(circle, rgba(63,185,128,0.20), transparent 62%);
-  }
-  .wrap { position: absolute; inset: 0; padding: 72px 84px; display: flex; flex-direction: column; }
-  .eyebrow {
-    font: 600 20px/1 ui-monospace, "SF Mono", Menlo, monospace;
-    letter-spacing: 0.08em; color: #3fb980; text-transform: uppercase;
-  }
-  h1 { font-size: 104px; font-weight: 800; letter-spacing: -0.035em; line-height: 1; margin-top: 22px; }
-  .sub { font-size: 32px; line-height: 1.3; color: #9da7b3; margin-top: 22px; max-width: 900px; }
-  .sub b { color: #e6edf3; font-weight: 600; }
-  .pipeline { display: flex; align-items: center; gap: 12px; margin-top: 44px; }
-  .stage {
-    font-size: 22px; font-weight: 600; padding: 12px 20px; border-radius: 999px;
-    background: #151b26; border: 1px solid #2a3240; color: #e6edf3;
-  }
-  .stage.hi { background: rgba(63,185,128,0.14); border-color: rgba(63,185,128,0.55); color: #7ee2b0; }
-  .arrow { color: #4b5563; font-size: 22px; }
-  .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; }
-  .agents { font-size: 22px; color: #9da7b3; }
-  .agents span { color: #e6edf3; font-weight: 600; }
-  .url { font: 500 22px/1 ui-monospace, "SF Mono", Menlo, monospace; color: #9da7b3; }
-</style>
-</head>
-<body>
-  <div class="grid"></div>
-  <div class="glow"></div>
-  <div class="wrap">
-    <div class="eyebrow">60+ tools · ranked · verified</div>
-    <h1>AI Dev Toolkit</h1>
-    <p class="sub">The best <b>skills, plugins, MCP servers and workflows</b> for AI coding agents, across the whole SDLC.</p>
-    <div class="pipeline">
-      <div class="stage hi">Plan</div><div class="arrow">→</div>
-      <div class="stage">Code</div><div class="arrow">→</div>
-      <div class="stage">Context</div><div class="arrow">→</div>
-      <div class="stage">Test</div><div class="arrow">→</div>
-      <div class="stage">Review</div><div class="arrow">→</div>
-      <div class="stage">Ship</div><div class="arrow">+</div>
-      <div class="stage hi">Writing</div>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AI Dev Toolkit 2.0</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1280px;
+        height: 640px;
+        overflow: hidden;
+      }
+      body {
+        background: #faf9f3;
+        color: #203c32;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        padding: 49px 64px;
+        position: relative;
+      }
+      header,
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      header {
+        font-size: 28px;
+        font-weight: 700;
+        border-bottom: 1px solid #bbc5b6;
+        padding-bottom: 22px;
+      }
+      small,
+      footer,
+      .card,
+      .drawer {
+        font:
+          600 20px Menlo,
+          monospace;
+      }
+      h1 {
+        margin: 53px 0 0;
+        font-size: 113px;
+        line-height: 0.92;
+        letter-spacing: -0.07em;
+      }
+      em {
+        font-family: Georgia, serif;
+        font-weight: 400;
+      }
+      p {
+        font-size: 30px;
+        margin-top: 24px;
+      }
+      .box {
+        position: absolute;
+        right: 74px;
+        top: 175px;
+        width: 390px;
+        height: 280px;
+        transform: rotate(-6deg);
+      }
+      .card,
+      .drawer {
+        position: absolute;
+        border: 2px solid #203c32;
+        border-radius: 10px;
+        box-shadow: 5px 5px 0 #203c32;
+        padding: 16px 20px;
+      }
+      .card {
+        width: 90%;
+        height: 140px;
+      }
+      .back {
+        top: 0;
+        left: 12%;
+        transform: rotate(10deg);
+        background: #e1bb9f;
+      }
+      .mid {
+        top: 17%;
+        left: 5%;
+        transform: rotate(4deg);
+        background: #e9e6d7;
+      }
+      .front {
+        top: 34%;
+        background: #dcf38e;
+      }
+      .drawer {
+        inset: 57% 0 0 -2%;
+        background: #203c32;
+        color: #dcf38e;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .drawer b {
+        font-size: 48px;
+      }
+      .drawer span {
+        border: 1px solid #91a98c;
+        padding: 9px;
+      }
+      footer {
+        position: absolute;
+        bottom: 39px;
+        left: 64px;
+        right: 64px;
+        border-top: 1px solid #bbc5b6;
+        padding-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <span>✳ &nbsp; AI Dev Toolkit</span><small>FIELD GUIDE / V2.0</small>
+    </header>
+    <h1>Build your<br /><em>agent stack.</em></h1>
+    <p>Find a tool. Save a stack. Share the link.</p>
+    <div class="box" aria-hidden="true">
+      <div class="card back">WORKFLOWS</div>
+      <div class="card mid">SKILLS</div>
+      <div class="card front">MCP SERVERS</div>
+      <div class="drawer"><span>AI DEV TOOLKIT</span><b>✳</b></div>
     </div>
-    <div class="foot">
-      <div class="agents">For <span>Claude Code · Codex · Cursor · Copilot · Gemini CLI</span></div>
-      <div class="url">github.com/uveshm003/ai-dev-toolkit</div>
-    </div>
-  </div>
-</body>
+    <footer>
+      <span>61 tools · 5 starter stacks</span
+      ><span>github.com/uveshm003/ai-dev-toolkit</span>
+    </footer>
+  </body>
 </html>

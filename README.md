@@ -1,4 +1,8 @@
-# AI Dev Toolkit
+# AI Dev Toolkit 2.0
+
+**[Open the tool explorer](https://uveshm003.github.io/ai-dev-toolkit/)** · [Browse the guide](#contents)
+
+Search 61 tools by task, filter by stage and compatibility, then share your picks in a single link. Try the [Flutter starter stack](https://uveshm003.github.io/ai-dev-toolkit/#stack=flutter-agent-plugins,dart-skills,marionette-mcp,context7,matt-pococks-skills) to see how a stack works.
 
 > The best **skills, plugins, MCP servers and workflows** for AI coding agents (Claude Code, Codex, Cursor, Copilot, Gemini CLI and more), organized across the whole software development lifecycle, from planning to shipping, plus writing.
 >
@@ -33,6 +37,8 @@
 ---
 
 ## 🆕 What's new
+
+- **2.0** adds the searchable tool explorer, five editable starter stacks and shareable stack links. To try it locally, open `docs/index.html` from a checkout.
 
 - **2026-11-24:** Six new tools: [Open Code Review](#open-code-review) (Alibaba) and [Plannotator](#plannotator) for review, [Modern Web Guidance](#modern-web-guidance) (Chrome, Edge, Firefox and MDN), [Astryx](#astryx) (Meta's design system), [Marionette MCP](#marionette-mcp) for Flutter and [/brag](#brag) for launch videos. All existing repos re-checked: none archived or moved.
 - **2026-11-19:** Tags on every entry, [Pick your stack](#-pick-your-stack) recipes, side-by-side comparisons of [workflows](#which-workflow), [spec tools](#which-spec-tool) and [browser tools](#which-browser-tool), and a weekly link check. Every link and install command re-verified.

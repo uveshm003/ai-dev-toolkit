@@ -50,3 +50,7 @@ Not ready to write a PR? [Suggest a tool](https://github.com/uveshm003/ai-dev-to
 ## Keeping it fresh
 
 A [weekly check](.github/workflows/link-check.yml) tests every link and flags repos that were archived, moved or deleted. Problems land in an issue labeled `broken-link`, which makes a good first contribution.
+
+## Updating the explorer
+
+The browser catalog combines repository links and compatibility tags from this guide’s entries in `README.md` with short card descriptions in `scripts/build_catalog.py`. To feature a tool, add its exact entry title and a one-sentence description to `SUMMARIES`, then run `python3 scripts/build_catalog.py`. Open `docs/index.html` to check its card and guide link. GitHub Pages can serve the `docs` folder directly.

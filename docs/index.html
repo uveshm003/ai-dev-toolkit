@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#203c32" />
+    <title>AI Dev Toolkit 2.0 · Tool explorer</title>
+    <meta
+      name="description"
+      content="Find tools for your coding agent, build a stack and share it with one link."
+    />
+    <meta property="og:title" content="AI Dev Toolkit 2.0" />
+    <meta
+      property="og:description"
+      content="A field guide to coding-agent tools. Find the right ones and share your stack."
+    />
+    <meta
+      property="og:image"
+      content="https://raw.githubusercontent.com/uveshm003/ai-dev-toolkit/main/.github/social-preview.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="catalog.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main">
+        <a class="brand" href="./"
+          ><span aria-hidden="true">✳</span> AI Dev Toolkit</a
+        ><a href="https://github.com/uveshm003/ai-dev-toolkit">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="edition">DEVELOPER FIELD GUIDE &nbsp;/&nbsp; V2.0</p>
+          <h1>Build your<br /><em>agent stack.</em></h1>
+          <p class="intro">
+            Find skills, plugins and MCP servers for the way you work. Pick your
+            tools and share the whole stack with one link.
+          </p>
+        </div>
+        <div class="filebox" aria-hidden="true">
+          <div class="sheet back">WORKFLOWS</div>
+          <div class="sheet mid">SKILLS</div>
+          <div class="sheet front">MCP SERVERS</div>
+          <div class="boxfront"><span>AI DEV TOOLKIT</span><b>✳</b></div>
+        </div>
+      </section>
+      <noscript
+        >The explorer uses JavaScript.
+        <a href="https://github.com/uveshm003/ai-dev-toolkit#readme"
+          >Browse the complete guide on GitHub.</a
+        ></noscript
+      >
+      <section class="stack" aria-labelledby="stack-title">
+        <div class="stack-head">
+          <h2 id="stack-title">Your stack <span id="stack-count">0</span></h2>
+          <button id="share" disabled>Copy stack link ↗</button>
+        </div>
+        <div id="picked"></div>
+        <div id="share-status" role="status"></div>
+        <textarea
+          id="manual-link"
+          aria-label="Stack to copy"
+          readonly
+          hidden
+        ></textarea>
+        <div class="recipes">
+          <span>Start with a recipe</span>
+          <div id="recipes"></div>
+        </div>
+      </section>
+      <section aria-labelledby="index-title" class="catalog">
+        <div class="index-head">
+          <h2 id="index-title">Tool index</h2>
+          <span role="status" id="count"></span>
+        </div>
+        <div class="controls">
+          <label
+            >Search<input
+              type="search"
+              id="search"
+              placeholder="Search tools or tasks…"
+          /></label>
+          <label
+            >Stage<select id="stage">
+              <option value="">All stages</option>
+            </select></label
+          >
+          <label
+            >Compatibility<select id="agent">
+              <option value="">All agents</option>
+            </select></label
+          >
+          <label
+            >Publisher<select id="publisher">
+              <option value="">All publishers</option>
+              <option value="official">Official</option>
+              <option value="community">Community</option>
+            </select></label
+          >
+        </div>
+        <div id="results"></div>
+        <div id="empty" hidden>
+          <p>No tools match these filters.</p>
+          <button id="reset">Clear filters</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>AI Dev Toolkit · 2.0</span
+      ><a href="https://github.com/uveshm003/ai-dev-toolkit#contributing"
+        >Suggest a tool ↗</a
+      >
+    </footer>
+  </body>
+</html>
