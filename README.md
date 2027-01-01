@@ -481,7 +481,7 @@ claude mcp add taskmaster-ai -- npx -y task-master-ai
 
 ### Spec Kitty
 
-[spec-kitty/spec-kitty](https://github.com/spec-kitty/spec-kitty) ![stars](https://img.shields.io/github/stars/spec-kitty/spec-kitty?style=flat-square&label=%E2%AD%90)
+[open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty) ![stars](https://img.shields.io/github/stars/open-kitty/spec-kitty?style=flat-square&label=%E2%AD%90)
 
 🤖 Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf, OpenCode +more
 
