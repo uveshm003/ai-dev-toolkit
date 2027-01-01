@@ -185,7 +185,7 @@ const catalog = [
     "name": "Spec Kitty",
     "stage": "Plan and spec",
     "anchor": "spec-kitty",
-    "repo": "https://github.com/spec-kitty/spec-kitty",
+    "repo": "https://github.com/open-kitty/spec-kitty",
     "tags": "🤖 Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf, OpenCode +more",
     "official": false,
     "summary": "Keep multiple contributors working against a shared spec and project charter."
